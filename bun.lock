@@ -33,7 +33,7 @@
         "oxlint": "^1.79.0",
         "oxlint-tsgolint": "^7.0.2001",
         "svelte": "^5.56.10",
-        "svelte-check-native": "^1.5.2",
+        "svelte-check-native": "^2.0.0",
         "tailwindcss": "^4.3.3",
         "typescript": "^7.0.0",
         "vite": "^8.2.2",
@@ -715,17 +715,17 @@
 
     "svelte": ["svelte@5.56.10", "", { "dependencies": { "@jridgewell/remapping": "^2.3.4", "@jridgewell/sourcemap-codec": "^1.5.0", "@sveltejs/acorn-typescript": "^1.0.10", "@types/estree": "^1.0.5", "@types/trusted-types": "^2.0.7", "acorn": "^8.12.1", "aria-query": "5.3.1", "axobject-query": "^4.1.0", "clsx": "^2.1.1", "devalue": "^5.8.1", "esm-env": "^1.2.1", "esrap": "^2.2.12", "is-reference": "^3.0.3", "locate-character": "^3.0.0", "magic-string": "^0.30.11", "zimmerframe": "^1.1.2" } }, "sha512-Lcxbj8I/KAbpY+VjtY4ENQBV0dDCipfGAhqb51XQZ67CIQqXgsv/8dPkbILaj4Fb6/b6JAEM/PIVbILXgDQy2g=="],
 
-    "svelte-check-native": ["svelte-check-native@1.5.2", "", { "optionalDependencies": { "svelte-check-native-darwin-arm64": "1.5.2", "svelte-check-native-darwin-x64": "1.5.2", "svelte-check-native-linux-arm64": "1.5.2", "svelte-check-native-linux-x64": "1.5.2", "svelte-check-native-win32-x64": "1.5.2" }, "peerDependencies": { "@typescript/native-preview": ">=7.0.0-dev.0", "typescript": "*" }, "optionalPeers": ["@typescript/native-preview", "typescript"], "bin": { "svelte-check-native": "bin/svelte-check-native.js" } }, "sha512-4BKbRrpkQbcmlv53Lb8H1HSBK+Bs0PeA16DIMEe52iqEZ8GZtOsH+QL0o3bB37GgbVnWbpR+o9tCPnq57KNtqA=="],
+    "svelte-check-native": ["svelte-check-native@2.0.0", "", { "optionalDependencies": { "svelte-check-native-darwin-arm64": "2.0.0", "svelte-check-native-darwin-x64": "2.0.0", "svelte-check-native-linux-arm64": "2.0.0", "svelte-check-native-linux-x64": "2.0.0", "svelte-check-native-win32-x64": "2.0.0" }, "peerDependencies": { "@typescript/native-preview": ">=7.0.0-dev.0", "typescript": "*" }, "optionalPeers": ["@typescript/native-preview", "typescript"], "bin": { "svelte-check-native": "bin/svelte-check-native.js" } }, "sha512-CrzYWebEwutt3L4ApJMDP4R+RoX+3JZjsA3Lca62nVWFPQgSiBmxbCp02pcYhqCEoYwbcsC6J69GS0/In1JqEA=="],
 
-    "svelte-check-native-darwin-arm64": ["svelte-check-native-darwin-arm64@1.5.2", "", { "os": "darwin", "cpu": "arm64" }, "sha512-Hj83OlJ9fuk5OLZh6owGpeSgojtjgU28P1YLqHoKgZ2B6VA3C0vAJtAJSRbRDEqz1e/X4Z3XjrWywxUKYb72VQ=="],
+    "svelte-check-native-darwin-arm64": ["svelte-check-native-darwin-arm64@2.0.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-2bVhm0FRdeRBwvsZTHg9wUDnF53ZThkHxEzwpGz1OCdvzd6npxEe6i6l7+7zsKWzicPvR2nYUpe5UVkAKfvZHw=="],
 
-    "svelte-check-native-darwin-x64": ["svelte-check-native-darwin-x64@1.5.2", "", { "os": "darwin", "cpu": "x64" }, "sha512-a82IPnOr6k0yULgZjLGhgA7cR9ETOzUm0/OmONv3Zuc3aeX+KbpY0EosXdMMU3w3XwMCEiPtlg4yCO3DEadKoQ=="],
+    "svelte-check-native-darwin-x64": ["svelte-check-native-darwin-x64@2.0.0", "", { "os": "darwin", "cpu": "x64" }, "sha512-ajzTyCIgCSqHWUEzW84/WIIMJ4zk9eA4dKbYgujwOq12kEd6+ExYrg+nScFQx4QMKojFMqK7oaigyklcpxpX2w=="],
 
-    "svelte-check-native-linux-arm64": ["svelte-check-native-linux-arm64@1.5.2", "", { "os": "linux", "cpu": "arm64" }, "sha512-gYCvQna9kwmy8UOt/vzEBIMsUs1xWFvp2iDspPnfoVbZQXSoMm6V1bBZotBHH0qzIzLJL3Kz6yGOsITveaqOYg=="],
+    "svelte-check-native-linux-arm64": ["svelte-check-native-linux-arm64@2.0.0", "", { "os": [ "linux", "android", ], "cpu": "arm64" }, "sha512-C/wvdDRLXe25nM09YnWYYw9AqM09QcQf8q0/1H7o3/Nehc6fq2JpK25Zgf1CpQ1UZiAkX8iaFskRpW8/77/KTA=="],
 
-    "svelte-check-native-linux-x64": ["svelte-check-native-linux-x64@1.5.2", "", { "os": "linux", "cpu": "x64" }, "sha512-xIpW82f+x3umEEMm71V3V4qZtWOjSK4euWgsQh8Vp7Yf9q/vO2FbI3nEntOprT/gmPy+8s56l7RtvfreNVC7Jg=="],
+    "svelte-check-native-linux-x64": ["svelte-check-native-linux-x64@2.0.0", "", { "os": "linux", "cpu": "x64" }, "sha512-GGszWXiycSSmFAbSxLHrd9SPQa0nYbsIY9n5nIZ2GbUpOJ9xXyYtpgaEK5kHtvDcDzWyZ5wrqqgi6Z+TSIxj4A=="],
 
-    "svelte-check-native-win32-x64": ["svelte-check-native-win32-x64@1.5.2", "", { "os": "win32", "cpu": "x64" }, "sha512-IaSEdEOAs7PepV5i9E/n8rMsYNVg+BO0kiFT9ed+DpJMnTVlB3BUra1Z/YF5RqV2wmNBlEGz2B6IZEi69E3qIQ=="],
+    "svelte-check-native-win32-x64": ["svelte-check-native-win32-x64@2.0.0", "", { "os": "win32", "cpu": "x64" }, "sha512-DG2RxrqOETRecF1JU0jX0i+3v9Fd9FjCcPmHYpEkoeJ2D9hrvrpn/5C/2D9JeKiI29Lv5xCJbxnG2jeHIVAmPw=="],
 
     "svelte-sonner": ["svelte-sonner@1.2.1", "", { "dependencies": { "runed": "^0.28.0" }, "peerDependencies": { "svelte": "^5.0.0" } }, "sha512-N00LOWb60fjKXULbpngku+7E9Krb16KpNq4/Eax5Vu7o1Dpbca55QpaLPsB+yp82JIEdFhfJuv5cVXLoe0ZtVA=="],
 
